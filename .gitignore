@@ -1,0 +1,68 @@
+# General Node.js / npm
+node_modules/
+.npm/
+npm-debug.log*
+yarn-debug.log*
+.DS_Store # macOS specific files
+Thumbs.db # Windows specific files
+
+# React Web Frontend Specific
+# This is the output directory for your web build (e.g., from `npm run build`)
+/web-build/
+/dist/
+
+# React Native Mobile App Specific
+# Android build artifacts
+/android/app/build/
+/android/.gradle/
+/android/.idea/
+/android/local.properties # Contains path to Android SDK, specific to your machine
+/android/captures/
+/android/app/.cxx/
+/android/app/.externalNativeBuild/
+/android/app/.DS_Store
+/android/.checksums
+*.aab # Generated Android App Bundles
+
+# iOS build artifacts
+/ios/build/
+/ios/.symlinks/
+/ios/Pods/ # Dependency management for iOS
+/ios/*.xcarchive # Xcode archives
+/ios/*.ipa # iOS application packages (for Ad Hoc/TestFlight)
+/ios/*.xcworkspace # If you regenerate this, keep it in sync
+
+# Sensitive Files & Private Keys (CRUCIAL for security!)
+.env # Contains environment variables (like API keys, URLs)
+.env.local
+.env.*.local
+*.pem # Private keys
+*.key # Private keys
+*.keystore # Your Android signing key (e.g., `my-upload-key.keystore`)
+debug.keystore # Android debug signing key (automatically generated)
+*.mobileprovision # iOS provisioning profiles
+
+# IDE and Editor Specific Files
+.idea/ # IntelliJ / Android Studio project files
+.vscode/ # VS Code settings
+.project
+.settings/
+.classpath
+*.sublime-project
+*.sublime-workspace
+
+# Large Dataset Files (VERY IMPORTANT for your PlantVillage dataset)
+# Your dataset should NOT be committed to Git due to its size.
+# Replace 'plantvillage-dataset/' with the actual path/name of your dataset folder.
+/plantvillage-dataset/
+# Or if it's a specific file type within a data folder:
+/data/*.jpg
+/data/*.png
+/data/*.zip
+# Or if you have a general large data folder you don't want to commit:
+/large_data/
+
+# Misc
+*.log
+*.tmp
+*.temp

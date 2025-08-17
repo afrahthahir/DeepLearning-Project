@@ -1,0 +1,25 @@
+Commands for gcloud setup
+
+1. Create a gcp account and gcp bucket with "models/potato.h5"
+2. Install gcloud sdk
+3. gcloud init
+4. gcloud functions deploy predict \
+  --runtime python310 \
+  --trigger-http \
+  --region=us-central1 \
+  --allow-unauthenticated \
+  --memory=1024MB \
+  --timeout=540s
+
+5. If this command fails, try this
+gcloud config set functions/gen2 False
+gcloud functions delete predict --region=us-central1 --gen2
+and then try the above deploy command at step 4
+
+
+URL got after uploading our google cloud function 
+
+POST
+https://us-central1-woven-backbone-469106-q0.cloudfunctions.net/predict
+Payload {file: "file.jpg"}
+Response {"class":"Healthy", "confidence": "99.8"}
