@@ -1,0 +1,24 @@
+{
+  "files": {
+    "main.css": "/react-app/static/css/main.5d5bbb67.chunk.css",
+    "main.js": "/react-app/static/js/main.2c542c54.chunk.js",
+    "main.js.map": "/react-app/static/js/main.2c542c54.chunk.js.map",
+    "runtime-main.js": "/react-app/static/js/runtime-main.19438aaa.js",
+    "runtime-main.js.map": "/react-app/static/js/runtime-main.19438aaa.js.map",
+    "static/js/2.fc2ce2e6.chunk.js": "/react-app/static/js/2.fc2ce2e6.chunk.js",
+    "static/js/2.fc2ce2e6.chunk.js.map": "/react-app/static/js/2.fc2ce2e6.chunk.js.map",
+    "static/js/3.fb5e625f.chunk.js": "/react-app/static/js/3.fb5e625f.chunk.js",
+    "static/js/3.fb5e625f.chunk.js.map": "/react-app/static/js/3.fb5e625f.chunk.js.map",
+    "index.html": "/react-app/index.html",
+    "static/css/main.5d5bbb67.chunk.css.map": "/react-app/static/css/main.5d5bbb67.chunk.css.map",
+    "static/js/2.fc2ce2e6.chunk.js.LICENSE.txt": "/react-app/static/js/2.fc2ce2e6.chunk.js.LICENSE.txt",
+    "static/js/main.2c542c54.chunk.js.LICENSE.txt": "/react-app/static/js/main.2c542c54.chunk.js.LICENSE.txt",
+    "static/media/bg.d6836046.png": "/react-app/static/media/bg.d6836046.png"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.19438aaa.js",
+    "static/js/2.fc2ce2e6.chunk.js",
+    "static/css/main.5d5bbb67.chunk.css",
+    "static/js/main.2c542c54.chunk.js"
+  ]
+}
