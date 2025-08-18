@@ -1,4 +1,4 @@
-PlantVillage Disease Prediction App 🌱
+Potato Disease Prediction App 🌱
 
 This repository contains the code for a mobile app (React Native) and a web frontend (React) designed to predict plant diseases, likely focusing on the PlantVillage dataset.
 
