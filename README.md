@@ -1,6 +1,9 @@
 # Potato Disease Prediction App 🌱
 
-This repository contains the code for a mobile app (React Native) and a web frontend (React) designed to predict plant diseases, likely focusing on the PlantVillage dataset.
+This project is a crop disease prediction system using TensorFlow, Keras, and CNNs.
+Deployed the model on Google Cloud Functions and integrated with a React
+Native + React web app hosted on AWS EC2. Enabled real-time disease detection
+with ~85% accuracy for farmers.
 
 📱 Mobile App (Android)
 If you'd like to install and try out the Android mobile app, you can download the APK file directly from this repository.
